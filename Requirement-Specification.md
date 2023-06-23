@@ -1,8 +1,8 @@
 # Overview
-Developer: Phong Nguyen.
-Target release: 7 July, 2023.
-Epic: Crawling data websites
-Coach: Huy Do.
+- Developer: Phong Nguyen.
+- Target release: 7 July, 2023.
+- Epic: Crawling data websites
+- Coach: Huy Do.
 
 # Objective
 Crawling all products in the websites (tiki.vn). Statitics the data and give some suggestions to using those data to increase ROI for business team if can.
@@ -36,6 +36,6 @@ Get all incredient and store to csv (only product has incredients)
 Download all images to local storage
 Suggest idea to use those data
 
-# Documents more
+# Documents
 
 
