@@ -19,6 +19,7 @@ Crawling all products in the websites (tiki.vn). Statitics the data and give som
 
 # Overall requirement 
 Get all products and attribute products to MongoDB
+
 Change Data Capture (CDC) from MongoDB to MySQL with some specific attributes
 * Product name
 * Short description
@@ -28,12 +29,16 @@ Change Data Capture (CDC) from MongoDB to MySQL with some specific attributes
 * Selling Count
 * Price
 * Category ID
+
 Statistics data
 * How many products in each categories
 * Original of products, how many products from China, compare rate between each country
 * Top 10 best selling products
+
 Get all incredient and store to csv (only product has incredients)
+
 Download all images to local storage
+
 Suggest idea to use those data
 
 # Documents
