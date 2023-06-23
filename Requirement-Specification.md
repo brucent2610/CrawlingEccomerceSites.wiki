@@ -9,7 +9,7 @@ Crawling all products in the websites (tiki.vn). Statitics the data and give som
 - Compare the prices between branch
 - Top 10 selling products
 - Top country with most products in
-...
+- ...
 
 # Goals
 - Collecting products in short terms
