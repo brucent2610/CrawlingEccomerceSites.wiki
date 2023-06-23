@@ -41,6 +41,6 @@ Download all images to local storage
 
 Suggest idea to use those data
 
-# Documents
+# Architecture
 [Architecture Version 01](https://i.imgur.com/hXIqMrh.png)
 
