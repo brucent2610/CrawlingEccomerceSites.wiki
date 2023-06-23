@@ -1,7 +1,7 @@
 # Overview
 Developer: Phong Nguyen.
 Target release: 7 July, 2023.
-Epic: Crawling data website.
+Epic: Crawling data websites
 Coach: Huy Do.
 
 # Objective
